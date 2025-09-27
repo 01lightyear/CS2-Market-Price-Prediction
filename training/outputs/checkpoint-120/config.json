@@ -1,0 +1,70 @@
+{
+  "architectures": [
+    "SpatioTemporalTransformer"
+  ],
+  "cross_attention_dim": 256,
+  "dropout_prob": 0.1,
+  "dtype": "float32",
+  "enable_smooth_quantile_loss": true,
+  "id_embedding_dim": 32,
+  "initializer_range": 0.02,
+  "item_feature_dim": 9,
+  "layer_norm_eps": 1e-05,
+  "market_feature_dim": 8,
+  "market_index_dropout": 0.1,
+  "market_index_embedding_dim": 16,
+  "market_index_ffn_hidden_size": 256,
+  "market_index_hidden_size": 64,
+  "market_index_mlp_hidden_size": 128,
+  "market_index_num_heads": 2,
+  "market_index_num_layers": 1,
+  "market_num_indices": 14,
+  "mdn_min_b": 1e-06,
+  "model_type": "csdata-spatiotemporal",
+  "moe_intermediate_size": 512,
+  "moe_top_k": 1,
+  "num_attention_heads": 8,
+  "num_items": 44,
+  "num_mixture_components": 5,
+  "num_moe_experts": 1,
+  "num_space_transformer_layers": 2,
+  "num_time_transformer_layers": 4,
+  "quantile_crossing_penalty_weight": 0.1,
+  "quantile_huber_beta": 0.05,
+  "quantile_smooth_alpha": 0.01,
+  "quantile_taus": [
+    0.1,
+    0.2,
+    0.8,
+    0.9
+  ],
+  "rope_theta": 10000.0,
+  "sequence_length": 270,
+  "short_term_conv_spans": [
+    [
+      0,
+      20
+    ],
+    [
+      21,
+      60
+    ],
+    [
+      61,
+      120
+    ]
+  ],
+  "short_term_dropout": 0.1,
+  "short_term_kernel_size": 5,
+  "space_hidden_size": 256,
+  "time_hidden_size": 256,
+  "time_lag_bias_clamp": 5.0,
+  "time_lag_hidden_size": 64,
+  "time_lag_num_features": 7,
+  "time_pool_dropout": 0.1,
+  "time_pool_num_segments": 4,
+  "transformers_version": "4.56.2",
+  "use_rope": true,
+  "use_short_term_conv": true,
+  "use_time_lag_bias": true
+}
